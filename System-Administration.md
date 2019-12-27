@@ -1,0 +1,6 @@
+* [Android Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Android-Administration)
+* [EdgeOS Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/EdgeOS-Administration)
+* [Linux Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Linux-Administration)
+* [MacOS Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration)
+* [Windows Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Windows-Administration)
+* [Shell Tricks](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks)
