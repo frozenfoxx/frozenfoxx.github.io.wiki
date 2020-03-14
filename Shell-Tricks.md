@@ -32,10 +32,6 @@ There are literally thousands of ways to get a system to perform any number of c
 
 # Shell Scripting
 
-* __Convert data to/from ASCII:__
-  * Convert from data to ASCII: `dd conv=ascii if=[data file] of=[ascii file]`
-  * Convert from ASCII to data: `dd conv=ebcdic if=[ascii file] of=[data file]`
-
 * __Generate password and replace in a file:__
   * export PASSWORD=`openssl rand -base64 15`; echo "Your password is $PASSWORD"; sed -i.bak s#CHANGE_ME#$PASSWORD# [path/to/file]
 
@@ -113,6 +109,7 @@ ssh -o StrictHostKeyChecking=no -t -i ~/.ssh/[trusted private key] [remote user 
 # File Operations
 
 ## Backup or Restore Disk with a Compressed ISO
+
 *Backup*
 
 ```
@@ -153,6 +150,11 @@ find [path] -type d -exec chmod [permissions] '{}'\;
 
 * __Notes:__  sometimes it's useful to change the permissions on files through a collection of directories without wishing to change the directories.
 * __Example:__  `find /export/home/ -type f -exec chmod -x '{}' \;`
+
+## Convert data to/from ASCII
+
+* Convert from data to ASCII: `dd conv=ascii if=[data file] of=[ascii file]`
+* Convert from ASCII to data: `dd conv=ebcdic if=[ascii file] of=[data file]`
 
 ## Convert FLAC to MP3
 
