@@ -1,4 +1,4 @@
-There are literally thousands of ways to get a Linux system to perform any number of creative solutions to difficult problems.  This page is dedicated to some of the more useful ones I've found.
+There are literally thousands of ways to get a system to perform any number of creative solutions to difficult problems.  This page is dedicated to some of the more useful ones I've found.
 
 # Table of Contents
 * [Shell Scripting](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#shell-scripting)
@@ -31,8 +31,14 @@ There are literally thousands of ways to get a Linux system to perform any numbe
   * [Upgrade and Cleanup All Gems](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#upgrade-and-cleanup-all-gems)
 
 # Shell Scripting
+
+* __Convert data to/from ASCII:__
+  * Convert from data to ASCII: `dd conv=ascii if=[data file] of=[ascii file]`
+  * Convert from ASCII to data: `dd conv=ebcdic if=[ascii file] of=[data file]`
+
 * __Generate password and replace in a file:__
   * export PASSWORD=`openssl rand -base64 15`; echo "Your password is $PASSWORD"; sed -i.bak s#CHANGE_ME#$PASSWORD# [path/to/file]
+
 * __Generate tokens / randomized strings:__
   * `openssl rand -base64 32`
   * `tr -cd '[:alnum:]' < /dev/urandom | fold -w30 | head -n1`
@@ -97,6 +103,7 @@ sed -e 'l1,l2!d' input_file > output_file.out
 ```
 
 ## Replace Last Line in a Remote File
+
 Judicious use of `sed` will allow you to strip the last line which you can then replace via `echo` without too much trouble.  The following example will show you how to do this to a remote `/etc/fstab` on OS X.
 
 ```
@@ -179,7 +186,9 @@ du -xh | sed -e [expression] -e [expression] | cut [columns] | sort -u | sed [ex
 * __Example:__  `du -xh | sed -e 's/  */ /g' -e 's/*/ /g' -e 's/ /\//g' | cut -f2,4 -d \/ | sort -u | sed 's/\//		/g'`
 
 # Networking
+
 ## cURL POST to Jenkins
+
 * __Issue:__  it's highly desirable to launch "builds" from Jenkins via remote trigger, such as when a prerequisite build is completed on another system.
 * __Solution 1:__  in the Jenkins build configuration you can set it to be signaled by a REST call using a set token.  Calling this via a cURL call isn't hard at all, but requires a user/password combination.
 
@@ -190,6 +199,7 @@ curl -X POST http://jenkins-host.somecompany.net:8080/job/Job%20Name%20Here/buil
 * __Notes:__  if you do NOT use a properly-authenticated user Jenkins will return a 404, path not found error.  The job path is most likely there, it's just the user's not able to "log in" and see it.
 
 ## Dump JSON Response via cURL/Ruby
+
 * __Issue:__  normally JSON responses can be ugly and sometimes you just want to quickly see the values without tearing a program apart.
 * __Solution 1:__  via Ruby and cURL you can quickly dump a clean, legible version of the JSON response.
 
@@ -198,6 +208,7 @@ curl -s "http://somewhere.net/json" | ruby -rjson -e 'print JSON.pretty_generate
 ```
 
 ## Fast and Simple HTTP Servers
+
 * __Issue:__ there are all sorts of instances where simply hosting a file for quick retrieval is necessary without the overhead of installing and configuring a full-blown web server like Apache or NGINX.  Fortunately there are numerous ways to quickly stand up a HTTP server for file serving.
 * __Solution 1:__ via Ruby:
 
@@ -212,6 +223,7 @@ python -m SimpleHTTPServer 9090
 ```
 
 ## SSH Bastion Hosts
+
 * __Issue:__ do not have direct SSH access to a system, but to a secondary system that DOES have access.
 * __Solution:__ SSH use what's called a "bastion host" to proxy commands. This is done via the `ProxyCommand` directive. For example, put this into your `~/.ssh/config` to proxy all SSH commands through a host `bastion` to reach the target `private1`:
 
@@ -226,6 +238,7 @@ Host bastion
 ```
 
 ## SSH KeepAlives
+
 * __Issue:__  ssh sessions can get dropped without constant activity within an activity threshold set on a server.
 * __Solution 1:__ adjust the ''ServerAliveInterval'' value on the client.
 
@@ -254,6 +267,7 @@ ssh -D [bind address:][bind port] [user]@[remote server]
 * __Example:__  `ssh -D 5218 someuser@172.31.255.31`
 
 # Python
+
 ## Upgrade All PIP Packages
 * __Issue:__  `pip` does not currently have an easy method to upgrade all packages.
 * __Solution:__  run the following command:
@@ -263,6 +277,7 @@ pip freeze --local | grep -v '^\-e' | cut -d = -f 1  | xargs pip install -U
 ```
 
 # Rake
+
 ## List All Rake Targets
 * __Issue:__ unlike make, knowing what targets are available in a Ruby project using rake is anything but obvious.  The user needs to know what targets are available.
 * __Solution:__  Use the `-T` option on rake.
@@ -272,6 +287,7 @@ $ rake -T
 ```
 
 # RPM
+
 ## Build a Custom RPM
 * __Issue:__ need a custom RPM built, given source and a SPEC file.
 * __Solution 1:__ first build the RPM directory structure
@@ -299,6 +315,7 @@ rpm -qlp [package].rpm
 ```
 
 # Ruby
+
 ## Upgrade and Cleanup All Gems
 * __Issue:__  `gem` does not currently have an easy method to upgrade **AND** clean up old versions of gems.
 * __Solution:__  run the following commands:
