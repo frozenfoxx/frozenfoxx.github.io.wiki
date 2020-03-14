@@ -11,6 +11,7 @@ There are literally thousands of ways to get a system to perform any number of c
   * [Change Permissions on Directories and Not Files](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#change-permissions-on-directories-and-not-files)
   * [Change Permissions on Files and Not Directories](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#change-permissions-on-files-and-not-directories)
   * [Create Directories from Filenames](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#create-directories-from-filenames)
+  * [Convert data and ASCII](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#convert-data-and-ascii)
   * [Convert FLAC to MP3](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#convert-flac-to-mp3)
   * [Show Real Sizes of Directories from the Top Level](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#show-real-sizes-of-directories-from-the-top-level)
 * [Networking](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks#networking)
@@ -151,7 +152,7 @@ find [path] -type d -exec chmod [permissions] '{}'\;
 * __Notes:__  sometimes it's useful to change the permissions on files through a collection of directories without wishing to change the directories.
 * __Example:__  `find /export/home/ -type f -exec chmod -x '{}' \;`
 
-## Convert data to/from ASCII
+## Convert data and ASCII
 
 * Convert from data to ASCII: `dd conv=ascii if=[data file] of=[ascii file]`
 * Convert from ASCII to data: `dd conv=ebcdic if=[ascii file] of=[data file]`
