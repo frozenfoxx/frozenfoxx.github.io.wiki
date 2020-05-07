@@ -1,17 +1,17 @@
 MacOS is a UNIX operating system owned by Apple.
 
 # Table of Contents
-* [Commands](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#commands)
-* [Procedures](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#procedures)
+* [Commands](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#commands)
+* [Procedures](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#procedures)
   * [Add/Remove Login Items from a User](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#addremove-login-items-from-a-user)
-  * [Change a Hostname](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#change-a-hostname)
-  * [Check if Packet Filter is Enabled](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#check-if-packet-filter-is-enabled)
-  * [Enable/Disable Key Repeat](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#enabledisable-key-repeat)
-  * [Mount NFS Shares on Boot](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#mount-nfs-shares-on-boot)
-  * [Set DNS with scutil](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#set-dns-with-scutil)
-  * [User Creation](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#user-creation)
-* [Launchd](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#launchd)
-* [Troubleshooting](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/OS-X-Administration#troubleshooting)
+  * [Change a Hostname](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#change-a-hostname)
+  * [Check if Packet Filter is Enabled](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#check-if-packet-filter-is-enabled)
+  * [Enable/Disable Key Repeat](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#enabledisable-key-repeat)
+  * [Mount NFS Shares on Boot](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#mount-nfs-shares-on-boot)
+  * [Set DNS with scutil](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#set-dns-with-scutil)
+  * [User Creation](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#user-creation)
+* [Launchd](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#launchd)
+* [Troubleshooting](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration#troubleshooting)
 
 # Commands
 
