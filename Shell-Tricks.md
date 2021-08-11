@@ -33,6 +33,14 @@ There are literally thousands of ways to get a system to perform any number of c
 
 # Shell Scripting
 
+* __Generate Linux-compatible, SHA-512 password (Python):__
+
+```
+$ python3 -c "from getpass import getpass; from crypt import *; \
+    p=getpass(); print('\n'+crypt(p, METHOD_SHA512)) \
+    if p==getpass('Please repeat: ') else print('\nFailed repeating.')"
+```
+
 * __Generate password and replace in a file:__
   * export PASSWORD=`openssl rand -base64 15`; echo "Your password is $PASSWORD"; sed -i.bak s#CHANGE_ME#$PASSWORD# [path/to/file]
 
