@@ -1,6 +1,5 @@
 # Table of Contents
 * [Projects](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Projects)
-  * [Cog Bundle Testing](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Cog-Bundle-Testing)
   * [Convert Acer C710 Chromebook to Linux Laptop](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Convert-Acer-C710-Chromebook-to-Linux-Laptop)
   * [Deploy Kubernetes Configuration with Puppet](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Deploy-Kubernetes-Configuration-with-Puppet)
   * [Minikube Setup](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Minikube-Setup)
