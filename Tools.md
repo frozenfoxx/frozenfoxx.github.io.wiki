@@ -1,4 +1,3 @@
-* [.NET](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/.NET)
 * [Calibre](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Calibre)
 * [Cog](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Cog)
 * [cURL](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/cURL)
