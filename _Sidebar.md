@@ -14,7 +14,6 @@
 * [Tools](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Tools)
   * [dnsmasq](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/dnsmasq)
   * [Docker](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Docker)
-  * [Docker Swarm](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Docker-Swarm)
   * [Facter](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Facter)
   * [Git](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Git)
   * [GitLab](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/GitLab)
