@@ -4,7 +4,6 @@
   * [Deploy Kubernetes Configuration with Puppet](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Deploy-Kubernetes-Configuration-with-Puppet)
   * [Minikube Setup](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Minikube-Setup)
   * [MiniNOC with a Beaglebone Black](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MiniNOC-with-a-Beaglebone-Black)
-  * [Puppet Testing with Docker](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Puppet-Testing-with-Docker)
 * [System Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/System-Administration)
   * [Android Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Android-Administration)
   * [EdgeOS Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/EdgeOS-Administration)
