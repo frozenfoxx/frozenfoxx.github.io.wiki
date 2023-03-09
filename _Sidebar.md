@@ -5,7 +5,6 @@
   * [Minikube Setup](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Minikube-Setup)
   * [MiniNOC with a Beaglebone Black](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MiniNOC-with-a-Beaglebone-Black)
 * [System Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/System-Administration)
-  * [Android Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Android-Administration)
   * [EdgeOS Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/EdgeOS-Administration)
   * [Linux Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Linux-Administration)
   * [MacOS Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/MacOS-Administration)
