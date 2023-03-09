@@ -12,7 +12,6 @@
   * [Windows Administration](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Windows-Administration)
   * [Shell Tricks](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Shell-Tricks)
 * [Tools](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Tools)
-  * [dnsmasq](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/dnsmasq)
   * [Docker](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Docker)
   * [Facter](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Facter)
   * [Git](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Git)
