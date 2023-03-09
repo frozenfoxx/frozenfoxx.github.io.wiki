@@ -20,7 +20,6 @@
   * [Hashcat](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Hashcat)
   * [IRC](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/IRC)
   * [Kubernetes](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Kubernetes)
-  * [Metasploit](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Metasploit)
   * [Minikube](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Minikube)
   * [Ncat](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Ncat)
   * [Netcat](https://github.com/frozenfoxx/frozenfoxx.github.io/wiki/Netcat)
